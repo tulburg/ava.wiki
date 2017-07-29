@@ -10,4 +10,4 @@ In the diagram, the `module` (e.g. Event Module) hosts two intents: `Intent A` (
 Most intents are actions that only happens at a user's action. Inputs from the users are parsed to the appropriate intent with a given [stemma](https://github.com/tulburg/ava/wiki/Behavior-Matrix). If the intent has no use of the input, it up triggers the input for the manager to re-dispatch or use an environment intent incase there are no registered module for the said input. 
 
 ### Interruption
-When an intent's module is interrupted, the intent will be completely dismissed. The intent maybe recalled if the module is continued from its paused state since modules have a persistent state system (see [modules](https://github.com/tulburg/ava/wiki/Behavior-Matrix)). 
+When an intent's module is interrupted, the intent will be completely dismissed. The intent maybe recalled if the module is continued from its paused state since modules have a persistent state system (see [modules](https://github.com/tulburg/ava/wiki/Modules)). 
