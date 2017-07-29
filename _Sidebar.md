@@ -1,7 +1,7 @@
-[Home](https://github.com/tulburg/ava/wiki/Home)
+#### [Home](https://github.com/tulburg/ava/wiki/Home)
 
-**Basic Concepts***
+**Basic Concepts**
 ___
-[Semantics](https://github.com/tulburg/ava/wiki/Semantics)
+#### [Semantics](https://github.com/tulburg/ava/wiki/Semantics)
 
-[Behavior Matrix](https://github.com/tulburg/ava/wiki/Behaviour-Matrix)
+#### [Behavior Matrix](https://github.com/tulburg/ava/wiki/Behaviour-Matrix)
