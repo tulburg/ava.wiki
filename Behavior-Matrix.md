@@ -7,3 +7,11 @@ For any module to take advantage of this functionality, a matchable argument of 
 [3:hey] = <<environment::respondent::repetition>>
 ```
 In the example, the trigger is saying "hey" 3 times, the environment module will call the respondent intent with an argument indicating a repetition.
+
+### Classes
+
+A class is a set of events that indicates an action. e.g. an engagement class
+```python
+hi ->  what are you up to  ->  so how is everybody   =  <<relationship::respondent::engagement>>
+```
+With a bit of psychology, a series of conversations or actions will be triggered to create a more captivating experience. 
