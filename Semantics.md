@@ -17,3 +17,17 @@ All modifiers operate on a subject or an object. To indicate this in symbols, su
 ```python
 sorry for bordering you = [sorry]([border](self))
 ```
+
+### Module Parsing
+The first level of normalization happens at the application level. The second level takes place in each module. In semantics, context will determine the meaning of each words in the sentence. At the first level, words are generally parsed to base words and minimal modifiers are considered. But in each module, further parsing takes place that follows case-method-value approach (methods: either a substitution, an insertion, a deletion or a transposition).
+
+### Object, Entities & Subjects
+In any language, a sentence is either about an object, entity or a subject. In Ava's semantics, these parameters are considered under parent - **Type**. For example, memories are all saved as **event type**. There parameters are referenced in the database in the object-reference-value format. i.e.
+```python
+0x4 name tolu    0x4 type 0x2     0x2 name person
+```
+In general, few things to bear in mind: 
+```python
+actions - <<programmed objective>>
+entity - do
+
