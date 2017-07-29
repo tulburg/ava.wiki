@@ -17,6 +17,8 @@ Every major actions in Ava is carried out by special programs called Intents. In
 Ava's functionalities are designed in modules. A modules consist of sets of intents, set of triggers and a matrix mapping.
 - [Speech Generation](https://google.com)
 Speech generation in Ava is achieved with a direct reverse of semantics as explained above. With this approach, given two parameters: `lexprof` & `clippings`, a unique and syntactically accurate phrase can be generated for any given set of symbols.
+- [Memory](https://github.com/tulburg/ava/wiki/Memory)
+Every event are logged as memories. Memory are generally registered under events. Memories can be recalled, used in conversations etc.
 
 ### Research & Development
 
