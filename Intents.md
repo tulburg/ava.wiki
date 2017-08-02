@@ -2,6 +2,8 @@ Every major actions in Ava is carried out by special programs called Intents. In
 
 Either processing user inputs or responding to system triggers, intent is the main power house of Ava, after giving set of instructions, intents could trigger other intents to perform smaller tasks. When a sub intent finishes with its required task, the parent intent is called with the result of the sub intent.
 
+![Intent life cycle](https://github.com/tulburg/ava/blob/master/res/img/intent-map.png)
+
 In the diagram, the `module` (e.g. Event Module) hosts two intents: `Intent A` (e.g. Calendar) and `Intent B` (e.g. Reminders). When the module is trigger for either of the intents, take A. After the intents finishes its first block (white) (e.g. parse the date time, title, location etc). At the second block (black), a new intent (Sub Intent A) is trigger for example, get any missing of the required data from the user. After the sub intent requirement has been met, the Intent A is called with the result and the module requirement will be met for intent A.
 
 `note: The sub intent could be from other modules`
